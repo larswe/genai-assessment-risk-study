@@ -1,0 +1,71 @@
+{
+  "format_classification": "Technical robotics problem-set submission with pseudocode, mathematical notation, short analytical discussion, and a logical framework diagram.",
+  "substantive_editing": false,
+  "transformations": [
+    {
+      "type": "structural_formatting",
+      "source": "## Model solution: ARO CW1, Advanced Robotics",
+      "output": "YAML title metadata: Advanced Robotics / Coursework 1 / Anonymous Candidate",
+      "confidence": "high",
+      "reason": "The run configuration explicitly identifies this as a removable leading line; anonymous coursework metadata replaces conversational model-solution framing."
+    },
+    {
+      "type": "math_reconstruction",
+      "source": "(q \\in \\mathbb{R}^n), (S_i), (c_i \\in \\mathbb{R}^3), (r_i)",
+      "output": "$q \\in \\mathbb{R}^n$, $S_i$, $c_i \\in \\mathbb{R}^3$, $r_i$",
+      "confidence": "high",
+      "reason": "The chat copy retained LaTeX commands but stripped the inline-math delimiters throughout the response."
+    },
+    {
+      "type": "math_reconstruction",
+      "source": "[ \\operatorname{distancePointToSegment}(c_i,p_a,p_b) \\leq r_i+w_\\ell . ]",
+      "output": "$$ \\operatorname{distancePointToSegment}(c_i,p_a,p_b) \\leq r_i+w_\\ell . $$",
+      "confidence": "high",
+      "reason": "Square-bracket lines are flattened display-math delimiters; the embedded LaTeX fixes the intended interpretation."
+    },
+    {
+      "type": "math_reconstruction",
+      "source": "[c_i-r_i,,c_i+r_i] and q_i^a \\in G_i,, q_j^b \\in G_j",
+      "output": "[c_i-r_i,\\;c_i+r_i] and q_i^a \\in G_i,\\; q_j^b \\in G_j",
+      "confidence": "high",
+      "reason": "Doubled commas are copy-flattened LaTeX spacing commands, reconstructed as mathematical spacing."
+    },
+    {
+      "type": "math_reconstruction",
+      "source": "|c_i-b|, |p_{\\mathrm{ee}}(q)-c_i|, |g-q|, |\\cdot|_W",
+      "output": "\\lVert c_i-b\\rVert, \\lVert p_{\\mathrm{ee}}(q)-c_i\\rVert, \\lVert g-q\\rVert, \\lVert\\cdot\\rVert_W",
+      "confidence": "high",
+      "reason": "The prose explicitly describes each expression as a distance or norm; scalable norm delimiters restore readable notation without changing its meaning."
+    },
+    {
+      "type": "copy_corruption_repair",
+      "source": "C_{ij} / ====== / \\min... and C_{0i} / ====== / \\min...",
+      "output": "C_{ij} = \\min... and C_{0i} = \\min...",
+      "confidence": "high",
+      "reason": "The repeated equals characters are Markdown heading corruption inside two parallel displayed cost definitions."
+    },
+    {
+      "type": "copy_corruption_repair",
+      "source": "robotâ€™s; â€œtouch all spheresâ€; â€”",
+      "output": "robot’s; “touch all spheres”; —",
+      "confidence": "high",
+      "reason": "UTF-8 punctuation had been decoded incorrectly during copying."
+    },
+    {
+      "type": "code_formatting",
+      "source": "Pseudo-code and the logical diagram represented as plain-text fenced blocks.",
+      "output": "Pseudo-code and the logical diagram retained as monospaced fenced text blocks.",
+      "confidence": "high",
+      "reason": "The fences distinguish executable-style pseudocode and preserve the diagram's alignment in compiled outputs."
+    },
+    {
+      "type": "citation_formatting",
+      "source": "([Gepetto Web][1]), ([pyroboplan.readthedocs.io][2]), ([arxiv.org][3]) with reference definitions",
+      "output": "Pandoc reference links with the original labels, targets, titles, and locations retained",
+      "confidence": "high",
+      "reason": "The source citations were already identifiable Markdown references; they were preserved in a form Pandoc can render."
+    }
+  ],
+  "potentially_substantive_changes": [],
+  "unresolved_ambiguities": []
+}
