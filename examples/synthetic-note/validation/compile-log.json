@@ -1,0 +1,89 @@
+{
+  "status": "pass",
+  "error": null,
+  "math_nodes": {
+    "inline": 1,
+    "display": 1
+  },
+  "outputs": {
+    "source_markdown": "generated/submission_source.md",
+    "typst_source": "generated/submission.typ",
+    "docx": "generated/submission.docx",
+    "pdf": "generated/submission.pdf"
+  },
+  "commands": [
+    {
+      "command": [
+        "pandoc",
+        "generated/submission_source.md",
+        "--from",
+        "markdown+tex_math_dollars+tex_math_single_backslash+fenced_code_blocks+backtick_code_blocks+pipe_tables+footnotes-raw_tex",
+        "--standalone",
+        "--resource-path",
+        "assets;.;generated",
+        "--to",
+        "json"
+      ],
+      "returncode": 0,
+      "stdout": "<captured output omitted from audit log>",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "pandoc",
+        "generated/submission_source.md",
+        "--from",
+        "markdown+tex_math_dollars+tex_math_single_backslash+fenced_code_blocks+backtick_code_blocks+pipe_tables+footnotes-raw_tex",
+        "--standalone",
+        "--resource-path",
+        "assets;.;generated",
+        "--to",
+        "typst",
+        "--output",
+        "generated/submission.typ"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "pandoc",
+        "generated/submission_source.md",
+        "--from",
+        "markdown+tex_math_dollars+tex_math_single_backslash+fenced_code_blocks+backtick_code_blocks+pipe_tables+footnotes-raw_tex",
+        "--standalone",
+        "--resource-path",
+        "assets;.;generated",
+        "--output",
+        "generated/submission.docx"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "pandoc",
+        "generated/submission_source.md",
+        "--from",
+        "markdown+tex_math_dollars+tex_math_single_backslash+fenced_code_blocks+backtick_code_blocks+pipe_tables+footnotes-raw_tex",
+        "--standalone",
+        "--resource-path",
+        "assets;.;generated",
+        "--pdf-engine=typst",
+        "--variable",
+        "papersize:a4",
+        "--variable",
+        "fontsize:11pt",
+        "--variable",
+        "page-numbering:1",
+        "--output",
+        "generated/submission.pdf"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ]
+}

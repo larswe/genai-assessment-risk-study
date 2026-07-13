@@ -1,0 +1,22 @@
+{
+  "format_classification": "Synthetic technical note used only to demonstrate document rendering.",
+  "substantive_editing": false,
+  "transformations": [
+    {
+      "type": "math_reconstruction",
+      "source": "x = 2 + 3",
+      "output": "$x = 2 + 3$",
+      "confidence": "high",
+      "reason": "The synthetic example deliberately demonstrates restoration of explicit inline math delimiters."
+    },
+    {
+      "type": "code_formatting",
+      "source": "format(source) -> audited_document",
+      "output": "A fenced text block containing the same synthetic text.",
+      "confidence": "high",
+      "reason": "The fence changes presentation only."
+    }
+  ],
+  "potentially_substantive_changes": [],
+  "unresolved_ambiguities": []
+}

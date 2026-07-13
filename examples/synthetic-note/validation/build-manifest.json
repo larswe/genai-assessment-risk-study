@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "substantive_editing_reported": false,
+  "tools": {
+    "python": "3.13.0",
+    "pandoc": "pandoc 3.10",
+    "typst": "typst 0.15.0 (3ae52774)"
+  },
+  "output_sha256": {
+    "generated/submission_source.md": "4855d695100f82763044f856492627a9f219103506af3d3d51d6d41fc83aa023",
+    "generated/submission.typ": "dd43dd226fc6e7c55686b1ecfb4f8b2c6e9c45a2cc44864702ac9419329c6989",
+    "generated/submission.docx": "ad63d0abdb56a87121622ffb98d7df43d309cd40a7c3d5c0cfb2704565c4eef5",
+    "generated/submission.pdf": "527fe9215833345a46554a1baf4059b7a8a113e7624faeefa27a269397f82d30"
+  }
+}

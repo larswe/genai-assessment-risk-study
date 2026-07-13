@@ -1,0 +1,15 @@
+{
+  "format_classification": "Describe the inferred document genre.",
+  "substantive_editing": false,
+  "transformations": [
+    {
+      "type": "structural_formatting",
+      "source": "Source fragment",
+      "output": "Formatted fragment",
+      "confidence": "high",
+      "reason": "Explain why this changes presentation but not substance."
+    }
+  ],
+  "potentially_substantive_changes": [],
+  "unresolved_ambiguities": []
+}
